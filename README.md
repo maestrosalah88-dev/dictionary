@@ -12,6 +12,8 @@
 3. Open index.html in your favorite web browser.
 
 ## Screenshots / Screencasts
+![WhatsApp Image 2026-01-18 at 23 33 06_4cb597e4](https://github.com/user-attachments/assets/0b39d9b8-f58e-42d2-9267-07c55f8c4bd3)
+
 
 
 ## License
